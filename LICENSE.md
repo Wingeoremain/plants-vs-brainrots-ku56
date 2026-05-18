@@ -1,4 +1,4 @@
-#  
+#  Raro brainrot evolution script es el mejor brainrot evolution script con venta automática y recursos infinitos. Seguro, confiable y optimizado para el máximo rendimiento.
 
 
 
